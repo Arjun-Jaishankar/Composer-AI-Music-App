@@ -1,1 +1,1 @@
-# Composer-AI-Music-App
+# Composer-AI-MutMix-App-using-GANs
